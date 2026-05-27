@@ -9,7 +9,7 @@ This tool does not edit game files. It listens to Forza telemetry on your PC and
 1. Open DSX and enable Incoming UDP on `127.0.0.1:6969`.
 2. Open Forza, enable Data Out, and set it to `127.0.0.1:5300`.
 3. Start DSX and keep it open.
-4. Double-click `Start-Background-Tray.vbs` before playing.
+4. Download and extract the zip anywhere you want, double-click `Start-Background-Tray.vbs` before playing.
 
 ## Requirements
 
